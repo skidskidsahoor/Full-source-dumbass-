@@ -1,0 +1,147 @@
+local _LocalPlayer3 = game.Players.LocalPlayer
+local _call5 = game:GetService('TweenService')
+local _call7 = game:GetService('StarterGui')
+local _call11 = Instance.new('ScreenGui', _LocalPlayer3:WaitForChild('PlayerGui'))
+
+_call11.Name = 'NexoSolana'
+
+local _call13 = Instance.new('Frame', _call11)
+
+_call13.Size = UDim2.new(0, 380, 0, 240)
+_call13.Position = UDim2.new(0.5, -190, 1.2000000000000455, 0)
+_call13.BackgroundColor3 = Color3.fromRGB(18, 18, 22)
+_call13.BorderSizePixel = 0
+
+local _call21 = Instance.new('UICorner', _call13)
+
+_call21.CornerRadius = UDim.new(0, 14)
+
+local _call25 = Instance.new('UIGradient', _call13)
+local _call35 = ColorSequence.new({
+    [1] = ColorSequenceKeypoint.new(0, Color3.fromRGB(90, 0, 255)),
+    [2] = ColorSequenceKeypoint.new(1, Color3.fromRGB(0, 170, 255)),
+})
+
+_call25.Color = _call35
+_call25.Rotation = 45
+
+local _call37 = Instance.new('Frame', _call13)
+
+_call37.Size = UDim2.new(1, -4, 1, -4)
+_call37.Position = UDim2.new(0, 2, 0, 2)
+_call37.BackgroundColor3 = Color3.fromRGB(15, 15, 15)
+_call37.BorderSizePixel = 0
+
+local _call45 = Instance.new('UICorner', _call37)
+
+_call45.CornerRadius = UDim.new(0, 12)
+
+local _call49 = Instance.new('TextLabel', _call37)
+
+_call49.Size = UDim2.new(1, 0, 0, 50)
+_call49.Text = 'RIVALS AUTO KILL'
+_call49.TextColor3 = Color3.fromRGB(255, 255, 255)
+_call49.BackgroundTransparency = 1
+_call49.Font = Enum.Font.GothamBold
+_call49.TextSize = 22
+
+local _call57 = Instance.new('TextBox', _call37)
+
+_call57.Size = UDim2.new(0.7999999999999545, 0, 0, 40)
+_call57.Position = UDim2.new(0.1, 0, 0.35, 0)
+_call57.PlaceholderText = 'ENTER KEY...'
+_call57.BackgroundColor3 = Color3.fromRGB(25, 25, 25)
+_call57.TextColor3 = Color3.fromRGB(255, 255, 255)
+_call57.Font = Enum.Font.Gotham
+_call57.TextSize = 15
+
+Instance.new('UICorner', _call57)
+
+local _call71 = Instance.new('TextButton', _call37)
+
+_call71.Size = UDim2.new(0.38, 0, 0, 40)
+_call71.Position = UDim2.new(0.08, 0, 0.7000000000000455, 0)
+_call71.Text = 'COPY LINK'
+_call71.BackgroundColor3 = Color3.fromRGB(40, 40, 60)
+_call71.TextColor3 = Color3.fromRGB(255, 255, 255)
+_call71.Font = Enum.Font.GothamBold
+
+Instance.new('UICorner', _call71)
+
+local _call85 = Instance.new('TextButton', _call37)
+
+_call85.Size = UDim2.new(0.38, 0, 0, 40)
+_call85.Position = UDim2.new(0.5399999999999636, 0, 0.7, 0)
+_call85.Text = 'CHECK KEY'
+_call85.BackgroundColor3 = Color3.fromRGB(40, 40, 60)
+_call85.TextColor3 = Color3.fromRGB(255, 255, 255)
+_call85.Font = Enum.Font.GothamBold
+
+Instance.new('UICorner', _call85)
+
+_call13.Size = UDim2.new(0, 300, 0, 180)
+
+local _call109 = _call5:Create(_call13, TweenInfo.new(0.6, Enum.EasingStyle.Quad), {
+    Size = UDim2.new(0, 380, 0, 240),
+    Position = UDim2.new(0.5, -190, 0.5, -120),
+})
+
+_call109:Play()
+
+_call13.BackgroundTransparency = 1
+_call13.BackgroundTransparency = (_call13.BackgroundTransparency - 0.10000000000002274)
+
+task.wait(0.04)
+
+_call13.BackgroundTransparency = (_call13.BackgroundTransparency - 0.10000000000002274)
+
+task.wait(0.04)
+
+_call13.BackgroundTransparency = (_call13.BackgroundTransparency - 0.10000000000002274)
+
+task.wait(0.04)
+
+_call13.BackgroundTransparency = (_call13.BackgroundTransparency - 0.10000000000002274)
+
+task.wait(0.04)
+
+_call13.BackgroundTransparency = (_call13.BackgroundTransparency - 0.10000000000002274)
+
+task.wait(0.04)
+
+_call13.BackgroundTransparency = (_call13.BackgroundTransparency - 0.10000000000002274)
+
+task.wait(0.04)
+
+_call13.BackgroundTransparency = (_call13.BackgroundTransparency - 0.10000000000002274)
+
+task.wait(0.04)
+
+_call13.BackgroundTransparency = (_call13.BackgroundTransparency - 0.10000000000002274)
+
+task.wait(0.04)
+
+_call13.BackgroundTransparency = (_call13.BackgroundTransparency - 0.10000000000002274)
+
+task.wait(0.04)
+
+_call13.BackgroundTransparency = (_call13.BackgroundTransparency - 0.10000000000002274)
+
+task.wait(0.04)
+_call71.MouseButton1Click:Connect(function()
+    setclipboard('https://roblox.com.ge/communities/6218777503/')
+    _call7:SetCore('SendNotification', {
+        Text = 'KEY COPIED TO CLIPBOARD',
+        Title = 'RIVALS',
+        Duration = 3,
+    })
+end)
+_call85.MouseButton1Click:Connect(function()
+    local _ = _call57.Text
+
+    _call7:SetCore('SendNotification', {
+        Text = 'INVALID KEY',
+        Title = 'RIVALS',
+        Duration = 3,
+    })
+end)
